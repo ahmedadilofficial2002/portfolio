@@ -26,6 +26,9 @@ a{
     color: #9C9C9C;
     text-decoration: none;
 }
+html{
+    overflow-x: hidden;
+}
 body{
     background-color: var(--bg);
     color: var(--text);
@@ -127,7 +130,7 @@ button, input, select, textarea{
 }
 .middle .right h1{
     color: #ffffff;
-    font-size: clamp(44px, 6vw, 76px);
+    font-size: clamp(38px, 6vw, 76px);
     font-weight: 800;
     line-height: 1.02;
     letter-spacing: -2px;
@@ -369,7 +372,7 @@ section.gallery.cyber {
     margin: 0 auto;
 }
 .gallery-grid.three {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
 }
 .gallery-card {
     position: relative;
@@ -504,7 +507,7 @@ section.gallery.cyber {
 /* ================= PROGRAMMING ================= */
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: 30px;
     max-width: 1000px;
     margin: 0 auto;
@@ -640,14 +643,15 @@ section.gallery.cyber {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 20px;
+        gap: 30px;
+        padding: 50px 24px 40px;
     }
     .middle .right p {
         width: auto;
         max-width: 90vw;
     }
     .middle .right .role {
-        padding: 10px 20px;
+        padding: 0;
     }
     .photo-frame,
     .photo-frame img {
@@ -662,6 +666,60 @@ section.gallery.cyber {
     }
     .section-title {
         font-size: 34px;
+    }
+}
+
+/* ---- Small phones ---- */
+@media (max-width: 560px) {
+    .black-section nav {
+        padding: 12px 20px;
+    }
+    .middle {
+        padding: 36px 18px 30px;
+    }
+    .photo-frame,
+    .photo-frame img {
+        width: 240px;
+        height: 240px;
+    }
+    .middle .right h1 {
+        letter-spacing: -1px;
+    }
+    .middle .right button {
+        width: 100%;
+        justify-content: center;
+        padding: 15px 24px;
+    }
+    section.skills,
+    section.gallery,
+    section.video-editing,
+    section.programming {
+        padding: 60px 18px;
+    }
+    .section-title {
+        font-size: 28px;
+    }
+    .skills-grid,
+    .gallery-grid,
+    .gallery-grid.three,
+    .video-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-socials {
+        gap: 22px;
+    }
+    .contact-hero {
+        padding: 70px 18px 30px;
+    }
+    .contact-hero h1 {
+        font-size: 30px;
+    }
+    .contact-wrap {
+        padding: 16px 18px 60px;
+    }
+    .contact-form {
+        padding: 26px 20px;
     }
 }
 
