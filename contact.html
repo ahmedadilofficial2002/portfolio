@@ -1,47 +1,175 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-        
-    <title>Contact Me</title>
+    <meta name="description" content="Get in touch with Ahmed Adel — Graphic Designer, Video Editor and Programmer.">
+    <title>Contact Me | Ahmed Adel</title>
+
+    <!-- Favicon (inline SVG, no extra file) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231b8ebb'/%3E%3Ctext%20x='16'%20y='23'%20font-size='20'%20font-family='Arial'%20font-weight='bold'%20fill='%23ffffff'%20text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+
+    <!-- Social sharing (Open Graph / Twitter) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Me | Ahmed Adel">
+    <meta property="og:description" content="Get in touch with Ahmed Adel — Graphic Designer, Video Editor and Programmer.">
+    <meta property="og:image" content="images/my pic1.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <div class="black-section">
-<nav>
-        <ul>
-            <a href="index.html"><li>Home</li>
-</a>
-            <a href="register.html"><li>Register</li></a>
-            <a href="login.html"><li>Login</li></a>
-            <a href="index.html"><li>My Portfolio</li></a>
-            <a  id=contact href="contact.html"><li>Contact me</li></a>
-            
-        </ul>
 
+    <section class="black-section small">
+        <nav>
+            <a href="index.html" class="logo">AHMED<span>.</span></a>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#graphic">Graphic Design</a></li>
+                <li><a href="index.html#video">Video Editing</a></li>
+                <li><a href="index.html#programming">Programming</a></li>
+                <li><a href="index.html#cyber">Cybersecurity</a></li>
+                <li><a id="contact" href="contact.html">Contact me</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
         </nav>
-    </div>
-    
-    <section class="contact-me">
-    <h2>Contact Me</h2>
-    <p>If you’d like to get in touch, feel free to reach out via social media or send me a message. I’m always open to new projects and collaborations!</p>
+    </section>
 
-    <div class="contact-socials">
-        <a href="https://www.instagram.com/_sweet1k/" target="_blank" aria-label="Instagram">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="https://www.tiktok.com/@__sweet1k?_r=1&_t=ZS-93pJcgLLHMK" target="_blank" aria-label="TikTok">
-            <i class="fa-brands fa-tiktok"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/ahmed-ali-886b00301?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn">
-            <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/sweet11k" target="_blank" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
-        </a>
-    </div>
-</section>
+    <section class="contact-hero">
+        <h1>Let's Work <span>Together</span></h1>
+        <p>Have a project, an idea or just want to say hello? I'm always open to new projects and collaborations!</p>
+    </section>
 
+    <section class="contact-wrap">
+        <div class="contact-info">
+            <div class="info-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Sudan</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                    <h4>Studying at</h4>
+                    <p>INES</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-briefcase"></i>
+                <div>
+                    <h4>Availability</h4>
+                    <p>Open to projects</p>
+                </div>
+            </div>
+            <a class="info-card whatsapp-card" href="https://wa.me/250795214810?text=Hello%20Ahmed%2C%20I%27d%20like%20to%20work%20with%20you" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                    <h4>WhatsApp</h4>
+                    <p>+250 795 214 810 — chat or send files</p>
+                </div>
+            </a>
+
+            <div class="info-socials">
+                <a href="https://www.instagram.com/_sweet1k/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@__sweet1k" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com/in/ahmed-ali-886b00301" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/ahmedadilofficial2002" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/moedzdgo" method="POST">
+            <div class="field">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="field">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="field">
+                <i class="fa-solid fa-tag"></i>
+                <input type="text" name="subject" placeholder="Subject" required>
+            </div>
+            <div class="field textarea">
+                <i class="fa-solid fa-comment"></i>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" id="sendBtn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form-note" id="formNote"></p>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <a href="index.html" class="logo">AHMED<span>.</span></a>
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/_sweet1k/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/ahmed-ali-886b00301" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.tiktok.com/@__sweet1k" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://github.com/ahmedadilofficial2002" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <p>© 2026 Ahmed Adel — All rights reserved.</p>
+    </footer>
+
+    <a href="#" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    <a href="https://wa.me/250795214810" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <script>
+        // Mobile menu toggle
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+        navMenu.querySelectorAll('a').forEach((a) =>
+            a.addEventListener('click', () => navMenu.classList.remove('open'))
+        );
+
+        // Back-to-top button
+        const toTop = document.getElementById('toTop');
+        window.addEventListener('scroll', () => {
+            toTop.classList.toggle('show', window.scrollY > 400);
+        });
+
+        // Contact form -> Formspree
+        const form = document.getElementById('contactForm');
+        const note = document.getElementById('formNote');
+        const sendBtn = document.getElementById('sendBtn');
+
+        form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            sendBtn.disabled = true;
+            note.style.color = '#1b8ebb';
+            note.textContent = 'Sending...';
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    note.style.color = '#1b8ebb';
+                    note.textContent = "Thanks! Your message was sent — I'll get back to you soon.";
+                    form.reset();
+                } else {
+                    note.style.color = '#e74c3c';
+                    note.textContent = 'Oops! Something went wrong. Please try again.';
+                }
+            } catch (err) {
+                note.style.color = '#e74c3c';
+                note.textContent = 'Network error. Please try again later.';
+            } finally {
+                sendBtn.disabled = false;
+            }
+        });
+    </script>
 </body>
 </html>
